@@ -35,13 +35,21 @@ I enjoy transforming complex technical challenges into practical software soluti
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Priyamdave1619&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Priyamdave1619&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 💡 Developer Philosophy
+
+> Build with purpose. Engineer with precision. Learn continuously. Deliver solutions that matter.
 
 ---
+
+## 📈 Profile Visitors
+
 [![](https://komarev.com/ghpvc/?username=Priyamdave1619&icon=0&color=0)](https://visitcount.itsvg.in)
+
+**Thanks for visiting my profile!** Feel free to explore my repositories, connect with me, and collaborate on interesting engineering projects.
+
+---
+
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
