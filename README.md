@@ -3,12 +3,16 @@
 
 Email Me 👉 ✉️ **davepriyam1966.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Center Base Exam system
-- 🌱 **I’m currently learning:** Blood, Rust, GO
-- 👯 **I’m looking to collaborate on:** i have my own Contribution 
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me: davepriyam1966@gmail.com
+I am a software engineer passionate about building intelligent, scalable, and production-oriented applications. My work focuses on Artificial Intelligence, Machine Learning, Large Language Models (LLMs), backend engineering, and full-stack application development.
+
+I enjoy transforming complex technical challenges into practical software solutions, designing reliable APIs, developing AI-powered systems, and exploring emerging technologies.
+
+- 🔭 **Currently Working On:** A Center-Based Examination Management System.
+- 🌱 **Currently Exploring:** Rust, Go, and advanced AI engineering.
+- 💡 **Areas of Interest:** Agentic AI, LLM Applications, RAG Systems, Distributed Systems, and Backend Architecture.
+- 👯 **Open To:** Open-source contributions, technical collaborations, and innovative projects.
+- 💬 **Ask Me About:** Python, FastAPI, AI/ML, LLMs, RAG, Backend Development, and Full-Stack Engineering.
+- 📫 **Email:** davepriyam1966@gmail.com
 
 ## 🔗 I am a AIML Engineer. 😊😊
 
